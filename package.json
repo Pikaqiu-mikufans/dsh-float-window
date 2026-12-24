@@ -1,0 +1,48 @@
+{
+  "name": "dsh-float-chat",
+  "version": "0.4.1-mod.1",
+  "description": "DeepSeek Harness (DSH) 桌面悬浮窗（修改版，适配 DSH Desktop 0.3.0-rc.5）：把对话变成独立置顶的 Windows 浮窗，支持插入文件和图片、Markdown 与数学公式排版，以及独立侧对话会话。基于 cyh3436332528/dsh-float-chat 0.4.0 (MIT) 修改。",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./plugin/host.js",
+    "./client": "./plugin/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "plugin/",
+    "window/",
+    "README.md",
+    "README.upstream.md",
+    "README.upstream.en.md",
+    "MODIFICATIONS.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "float-window",
+    "always-on-top",
+    "chat",
+    "attachments",
+    "markdown"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pikaqiu-mikufans/dsh-float-chat.git"
+  },
+  "homepage": "https://github.com/Pikaqiu-mikufans/dsh-float-chat#readme",
+  "bugs": {
+    "url": "https://github.com/Pikaqiu-mikufans/dsh-float-chat/issues"
+  },
+  "dsh": {
+    "bundle": { "patch": "./plugin/cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

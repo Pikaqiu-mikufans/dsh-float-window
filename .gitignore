@@ -1,0 +1,18 @@
+# 运行时/隐私数据：绝不能提交
+node_modules/
+window/webview-data/
+window/window-log*.txt
+window/window-state.txt
+window/float-settings.json
+window/clean-pending.txt
+
+# 打包产物
+*.tgz
+*.zip
+dist/
+
+# 编辑器/系统杂项
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
