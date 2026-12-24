@@ -27,11 +27,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Pikaqiu-mikufans/dsh-float-chat.git"
+    "url": "git+https://github.com/Pikaqiu-mikufans/dsh-float-window.git"
   },
-  "homepage": "https://github.com/Pikaqiu-mikufans/dsh-float-chat#readme",
+  "homepage": "https://github.com/Pikaqiu-mikufans/dsh-float-window#readme",
   "bugs": {
-    "url": "https://github.com/Pikaqiu-mikufans/dsh-float-chat/issues"
+    "url": "https://github.com/Pikaqiu-mikufans/dsh-float-window/issues"
   },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },

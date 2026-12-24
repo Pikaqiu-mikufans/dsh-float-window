@@ -32,7 +32,7 @@
 ### 从 GitHub 安装
 
 ```powershell
-dsh plugin --profile desktop add github:Pikaqiu-mikufans/dsh-float-chat
+dsh plugin --profile desktop add github:Pikaqiu-mikufans/dsh-float-window
 ```
 
 或者下载 Release 里的 `dsh-float-chat-0.4.1-mod.1.tgz`：
